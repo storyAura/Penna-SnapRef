@@ -22,7 +22,7 @@ A plugin for [Penna](https://github.com/storyAura/Penna) that draws a character 
 
 ## Installation
 
-Switch on **Plugins** in **Settings → Experimental**, then use **Install from GitHub** with this repository's address, or **Install from folder** with a downloaded copy. Requires Penna 1.0.5 or newer. The plugin contains content only and runs no program.
+In **Settings → Plugins**, use **Install from GitHub** with this repository's address, or **Install from folder** with a downloaded copy. Requires Penna 1.0.5 or newer. The plugin contains content only and runs no program.
 
 ## License
 
